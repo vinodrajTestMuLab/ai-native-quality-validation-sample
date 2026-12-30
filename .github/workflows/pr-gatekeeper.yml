@@ -12,7 +12,7 @@ jobs:
     name: Check PR author
     # Only enforce on the upstream (LambdaTest) repo; forks skip this entirely
     if: github.repository_owner == 'LambdaTest'
-    runs-on: ubuntu-latest
+    runs-on: embody-2vcpu-ubuntu-2604
     steps:
       - name: Check if PR author is allowed
         id: check
